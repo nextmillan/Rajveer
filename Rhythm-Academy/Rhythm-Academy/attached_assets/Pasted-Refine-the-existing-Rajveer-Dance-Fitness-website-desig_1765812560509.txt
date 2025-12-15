@@ -1,0 +1,57 @@
+Refine the existing Rajveer Dance Fitness website design.
+
+Do NOT rebuild from scratch.
+Iterate on the current layout.
+
+Main goals:
+- Make the site feel more lively, energetic, and visual
+- Reduce the “too dark / empty” feeling
+- Add human-designed personality without making it messy
+
+Required changes:
+
+1. Add images (very important)
+   - Add a hero background image related to dance / fitness (dark overlay)
+   - Add images inside the Services section (one image per service card)
+   - Add images or visual accents in the Courses section
+   - Images should feel realistic and local, not corporate stock
+
+2. Improve color usage
+   - Keep black as the base
+   - Introduce 1–2 secondary accent colors (for example: red + warm orange or red + electric blue)
+   - Use color sparingly for:
+     - Section dividers
+     - Highlights
+     - Small UI accents
+   - Avoid making everything pure black
+
+3. Improve visual hierarchy
+   - Increase spacing between sections
+   - Use subtle section background variations (very dark gray vs black)
+   - Add soft gradients or glow effects behind key elements
+   - Reduce the feeling of empty vertical space
+
+4. Services section redesign
+   - Convert services into image-based cards
+   - Image on top, title below
+   - Add hover interaction (scale, glow, border highlight)
+   - Make this section visually rich
+
+5. Courses section refinement
+   - Add visual tags or badges (e.g. “Popular”, “Monthly”)
+   - Use accent color to highlight prices
+   - Make pricing feel intentional, not plain text
+
+6. Overall design tone
+   - Still sleek and modern
+   - But more energetic, like a dance studio brand
+   - Should feel like a real local business website, not a portfolio template
+
+Rules:
+- No AI-style marketing text
+- Keep text minimal
+- Focus on visuals and layout
+- Use Tailwind utilities only
+- Maintain responsiveness
+
+The final result should look like a real, client-ready dance academy website, not a minimal demo.

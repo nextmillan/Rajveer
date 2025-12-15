@@ -1,0 +1,86 @@
+Act as a professional human web designer (not an AI content writer).
+
+Create a sleek, modern, human-designed demo website for a local dance and fitness academy named
+“Rajveer Dance Fitness”.
+
+Rules (very important):
+- Avoid generic AI phrases and marketing fluff
+- Keep text short, natural, and minimal
+- Use real-world spacing, hierarchy, and restraint
+- Prioritize visual design over text quantity
+- No emojis
+- No over-explaining sections
+- Make it feel handcrafted by a human designer
+
+Tech:
+- Single page (index.html)
+- HTML + Tailwind CSS via CDN + vanilla JS only
+- Mobile-first and fully responsive
+- Google Font: Poppins
+- Dark UI with subtle red accent
+- Use whitespace, not heavy gradients
+- Smooth hover and micro-interactions only
+
+Design style:
+- Premium local brand
+- Minimal but powerful
+- Large typography
+- Subtle borders, soft shadows
+- Card layouts that feel intentional
+- No stock-website clichés
+
+Content structure:
+
+1. Hero
+   - Large academy name
+   - Small, understated tagline: “Dance • Fitness • Choreography”
+   - Two minimal CTA buttons:
+     - Call Now
+     - Free Admission
+   - No long descriptions
+
+2. About
+   - 2–3 short, natural lines about training, performance, and fitness
+   - Text should sound like written by a human, not promotional
+
+3. Services
+   - Simple grid of clean cards
+   - Only service titles (no paragraphs):
+     - Marriage Functions
+     - School Events
+     - Wedding Choreography
+     - Home Dance Training
+     - Shooting & Editing
+     - Fitness & Fat Loss
+
+4. Courses & Fees
+   - Minimal pricing cards
+   - Clean typography, no sales language
+   - Clearly show:
+     - Basic (Bhojpuri & Bollywood)
+       • 1 Month – ₹500
+       • 3 Months – ₹1200
+     - Hip Hop – ₹1000 / month
+     - Special batch for ladies & girls
+
+5. Highlight strip
+   - Simple banner stating:
+     “Admission Free”
+   - Bold but minimal
+
+6. Contact
+   - Clean layout, not a form
+   - Address and phone number
+   - Click-to-call button
+   - No fake testimonials or maps
+
+7. Footer
+   - Small, understated footer
+   - Academy name and location
+
+Extra instructions:
+- Use semantic HTML
+- Use Tailwind utility classes only
+- Keep code readable and organized
+- The final site should feel like a ₹20k–₹30k handcrafted local business website
+- The page should look good even with minimal content
